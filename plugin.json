@@ -1,0 +1,17 @@
+{
+  "name": "res-first-principles-decomposition",
+  "displayName": "First-Principles Problem Decomposition and Assumption Challenging (Phân rã vấn đề theo tư duy nguyên bản và kiểm tra giả định)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/res-first-principles-decomposition",
+  "homepage": "https://github.com/vbc-official",
+  "description": "First-Principles Problem Decomposition and Assumption Challenging | Phân rã vấn đề theo tư duy nguyên bản và kiểm tra giả định - Phân tách bài toán phức tạp về các chân lý vật lý",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply res-first-principles-decomposition (Phân rã vấn đề theo tư duy nguyên bản và kiểm tra giả định) to my current task",
+    "Validate inputs and checklist for res-first-principles-decomposition"
+  ]
+}
